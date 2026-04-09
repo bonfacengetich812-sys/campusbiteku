@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusBites KU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CampusBites KU</h1>
+    <p>Food delivery at Kenyatta University</p>
+  </header>
+
+  <section class="menu">
+    <h2>Menu</h2>
+
+    <div class="item">
+      <h3>Ugali + Chicken</h3>
+      <p>Ksh 180</p>
+      <button onclick="addToCart('Ugali + Chicken', 180)">Add to Cart</button>
+    </div>
+
+    <div class="item">
+      <h3>Chapati 3 + Beans</h3>
+      <p>Ksh 100</p>
+      <button onclick="addToCart('Chapati 3 + Beans', 100)">Add to Cart</button>
+    </div>
+
+    <div class="item">
+  <h3>Pilau + Beef</h3>
+  <p>Ksh 200</p>
+  <button onclick="addToCart('Pilau + Beef', 200)">Add to Cart</button>
+</div>
+
+<div class="item">
+  <h3>rice + chapo2</h3>
+  <p>Ksh 80</p>
+  <button onclick="addToCart('rice + chapo2', 80)">Add to Cart</button>
+</div>
+
+  </section>
+
+  <section class="cart">
+    <h2>Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: Ksh <span id="total">0</span></p>
+  </section>
+
+  <section class="checkout">
+    <h2>Checkout</h2>
+    <input type="text" placeholder="Name" id="name">
+    <input type="text" placeholder="Phone" id="phone">
+    <input type="text" placeholder="Hostel" id="hostel">
+    <button onclick="placeOrder()">Place Order</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
